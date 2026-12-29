@@ -78,6 +78,18 @@ flowchart LR
 
 ---
 
+## 示波器实测波形（RIGOL DS1062C）
+
+| 正弦波（`1.000 kHz`） | 方波（`1.102 kHz`，`50.0%` 占空比） |
+| :---: | :---: |
+| ![Sine 1kHz](docs/images/osc_sine_1khz.jpg) | ![Square 50%](docs/images/osc_square_50pct.jpg) |
+
+| 方波（`1.303 kHz`，`82.3%` 占空比可调） | 锯齿波（`500.4 Hz`） |
+| :---: | :---: |
+| ![Square 82.3%](docs/images/osc_square_82pct.jpg) | ![Sawtooth 500Hz](docs/images/osc_sawtooth_500hz.jpg) |
+
+---
+
 ## 仓库结构
 
 ```text
@@ -106,3 +118,7 @@ STM32-DAC8830-Signal-Generator/
 1. 克隆本仓库后，使用 **STM32CubeMX** 打开根目录的 `bo2.ioc`，点击 **Generate Code** 自动重新生成 `Drivers/`（*注意保留 `Core/Src/main.c` 中 `USER CODE` 区域的业务逻辑*）。
 2. 使用 **Keil MDK-ARM** 打开 `MDK-ARM/bo2.uvprojx`，完成编译并通过 ST-Link / J-Link 烧录到 STM32F103C8T6。
 3. *注*：`simulation/proteus_dac0832/main.c` 仅作早期仿真对照（使用 `GPIOA->ODR` 8 位并口驱动 DAC0832），与实物 SPI 接线不同，请勿混用。
+
+### 早期 Proteus 仿真原理图参考（DAC0832 并口版）
+
+![Proteus Schematic](docs/images/proteus_schematic.png)
