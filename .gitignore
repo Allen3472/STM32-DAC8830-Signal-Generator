@@ -1,0 +1,28 @@
+# STM32CubeMX generated HAL library (re-generate via bo2.ioc)
+Drivers/
+
+# Keil MDK build outputs & user files
+MDK-ARM/bo2/
+MDK-ARM/RTE/
+*.uvguix.*
+*.lst
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.map
+*.lnp
+*.dep
+*.htm
+*.build_log.htm
+.mxproject
+Debug/
+Release/
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
